@@ -3,7 +3,7 @@ session_start();
 
 include("fungsi.php");
 
-echo "<h1>hai disana</h1>" ;
+ echo "<h1>hai disana</h1>" ;
 echo bersihkan ("<style>
 		* {
 			font-weight: bolder;
@@ -15,7 +15,15 @@ echo "<script>
 echo bersihkan("<h1>hai disana</h1>");
 echo bersihkan("<script>
 			alert('hai');
-			</script>");
+			</script>"); 
+
+// Mengambil nilai teks dari $_POST (selalu string dan sudah di-trim).
+function ambilTeks(string $kunci): string
+{
+	$nilai = $_POST[$kunci] ?? "";
+	return is_scalar($nilai) ? trim((string) $nilai) : "";
+}
+
 
 // P7: Memproses data formulir dan menyimpannya ke dalam session.
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
