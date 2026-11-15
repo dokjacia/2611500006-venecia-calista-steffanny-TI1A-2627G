@@ -5,3 +5,4 @@ pada p9, saya melakukan:
 
 2. membuat fungsi bersihkan ($teks) untuk membatalkan eksekusi skrip html atau javascript sebelum output dihasilkan. tanpa fungsi bersihkan (), output akan di eksekusi contoh nya <h1>teks</h1> membuat teks menjadi heading, dengan fungsi () bersihkan, out put menjadi  <h1>teks</h1> tanpa membuat teks menjadi heading 
 
+3. membuat file dengan nama fungsi.php
