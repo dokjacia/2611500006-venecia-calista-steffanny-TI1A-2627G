@@ -4,10 +4,10 @@ include("fungsi.php");
 
 // Catatan: Output echo di bawah ini hanya untuk testing, pastikan tidak mengganggu tampilan utama
 echo "<h1>hai disana</h1>";
-echo bersihkan("<style>* { font-weight: bolder; }</style>");
+/*echo bersihkan("<style>* { font-weight: bolder; }</style>");
 echo "<script>alert('hai');</script>";
 echo bersihkan("<h1>hai disana</h1>");
-echo bersihkan("<script>alert('hai');</script>");
+echo bersihkan("<script>alert('hai');</script>");*/
 
 // Mengambil nilai teks dari $_POST (selalu string dan sudah di-trim).
 function ambilTeks(string $kunci): string {
