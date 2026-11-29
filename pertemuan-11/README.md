@@ -1,1 +1,9 @@
 # Pertemuan 11
+
+pada p11, yang saya lakukan adalah:
+
+1. menyalin file pada p10, membuat file baru (koneksi php) dan menjadikan sebagai baseline pada P11
+2. saya memeriksa phpmyadmin apakah data base pada tbl_kontak_2611500006 masih menyimpan data pada p10,yang ditemukakkan adalah bahwa data masih tersimpan aman didalam database phpmyadmin yang di check melalui http://localhost/phpmyadmin/index.php?route=/sql&pos=0&db=db_pwd_2611500006&table=tbl_kontak_2611500006
+3. Isi data login database: Tulis $host = "localhost", $user = "root", $password = "", sama $database = "db_pwd_nim"
+4. Matikan error otomatis: Tambah baris mysqli_report(MYSQLI_REPORT_OFF); biar error-nya bisa di atur kapan-pun yang diinginkan 
+5. Sambungin ke MySQL: Pake $koneksi = mysqli_connect(...), terus kasih if (!$koneksi) untuk menmpilkan pesan gagal kalo nggak nyambung.
