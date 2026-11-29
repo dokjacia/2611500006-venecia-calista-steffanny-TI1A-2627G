@@ -7,4 +7,5 @@ pada p11, yang saya lakukan adalah:
 3. Isi data login database: Tulis $host = "localhost", $user = "root", $password = "", sama $database = "db_pwd_nim"
 4. Matikan error otomatis: Tambah baris mysqli_report(MYSQLI_REPORT_OFF); biar error-nya bisa di atur kapan-pun yang diinginkan 
 5. Sambungin ke MySQL: Pake $koneksi = mysqli_connect(...), terus kasih if (!$koneksi) untuk menmpilkan pesan gagal kalo nggak nyambung.
-6. Tes berhasil: Bikin file sementara uji_koneksi.php buat ngecek tulisan "Koneksi ke basis data berhasil.", 
+6. membuat file uji_koneksi.php dan menguji tampilan dan hasilnya berhasil: Bikin file sementara uji_koneksi.php buat ngecek tulisan "Koneksi ke basis data berhasil.", habis itu dihapus
+7. 

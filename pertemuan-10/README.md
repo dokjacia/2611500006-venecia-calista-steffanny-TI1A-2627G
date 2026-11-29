@@ -8,4 +8,5 @@ http://localhost/pwd/TI1A/2611500006-venecia-calista-steffanny-TI1A-2627G/pertem
 3. memeriksa atribut yang di perlukan pada halaman modul bagian c1-c3
 4. mencoba membuat tabel diphpmyadmin melalui browser dan menujukan hasilnya dalam bentuk tabel sesuai intruksi
 5. menambahkan isi tabel diphpmyadmin dan di save
-6. mwnguji dan menambahkan data langsung dari database dari metode tab insert dengan 2 metode hingga bisa menampilkan 2 data 
+6. mwnguji dan menambahkan data langsung dari database dari metode tab insert dengan 2 metode hingga bisa menampilkan 2 data dan tab browse untuk ingin 
+7. mengekspor basis data tbl ke dalam folder pertemuan 10
