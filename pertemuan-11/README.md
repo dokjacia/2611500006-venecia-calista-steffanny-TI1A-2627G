@@ -16,3 +16,5 @@ Menambahkan pemanggilan berkas koneksi menggunakan require_once("koneksi.php"); 
 10. Memeriksa Ketersediaan Koneksi pada Halaman Utama:Saya memastikan urutan kode pada `index.php` sudah memanggil `koneksi.php` sebelum proses pengelolaan data basis data dijalankan, serta memastikan pengecekan kegagalan koneksi tetap ditangani oleh fungsi `die()` di dalam `koneksi.php`.
 11. Menguji Integrasi PHP dengan MySQL:Saya menjalankan layanan Apache dan MySQL di Laragon lalu mengakses halaman `pertemuan-11` melalui peramban, dan halaman utama berhasil ditampilkan dengan normal tanpa memunculkan pesan galat kegagalan koneksi.
 12. Menentukan Kueri SELECT pada Tabel Kontak: Menambahkan kueri SELECT pada index.php 
+13. Menambahkan $hasil = mysqli_query($koneksi, $sql);
+14. Memeriksa dan Menguji Keberhasilan Kueri SELECT: Menambahkan pemeriksaan if (!$hasil) setelah mysqli_query(). Menguji aplikasi dengan nama tabel sementara yang tidak tersedia dan memastikan pesan "Kueri SELECT gagal dijalankan." muncul, lalu mengembalikan nama tabel ke tbl_kontak_2611500006 dan menguji halaman utama kembali.

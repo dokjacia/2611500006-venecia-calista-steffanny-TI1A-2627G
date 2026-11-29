@@ -7,9 +7,13 @@ require_once("fungsi.php");
 #P11
 require_once("koneksi.php");
 
-$hasil = mysqli_query($koneksi, $sql);
 // P11: Mengambil data kontak dari basis data menggunakan operasi READ.
 $sql = "SELECT * FROM tbl_kontak_2611500006";
+$hasil = mysqli_query($koneksi, $sql);
+// P11: Memeriksa keberhasilan kueri SELECT.
+if (!$hasil) {
+    die("Kueri SELECT gagal dijalankan.");
+}
 
 // Catatan: Output echo di bawah ini hanya untuk testing, pastikan tidak mengganggu tampilan utama
 //echo "<h1>hai disana</h1>";
