@@ -13,3 +13,5 @@ pada p11, yang saya lakukan adalah:
 9. Menonaktifkan atau memberi tanda komentar pada baris session_start();.
 Memuat berkas fungsi.php dengan require_once("fungsi.php");.
 Menambahkan pemanggilan berkas koneksi menggunakan require_once("koneksi.php"); agar variabel $koneksi bisa dipakai di halaman utama.
+10. Memeriksa Ketersediaan Koneksi pada Halaman Utama:Saya memastikan urutan kode pada `index.php` sudah memanggil `koneksi.php` sebelum proses pengelolaan data basis data dijalankan, serta memastikan pengecekan kegagalan koneksi tetap ditangani oleh fungsi `die()` di dalam `koneksi.php`.
+11. Menguji Integrasi PHP dengan MySQL:Saya menjalankan layanan Apache dan MySQL di Laragon lalu mengakses halaman `pertemuan-11` melalui peramban, dan halaman utama berhasil ditampilkan dengan normal tanpa memunculkan pesan galat kegagalan koneksi.
