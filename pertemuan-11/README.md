@@ -18,3 +18,4 @@ Menambahkan pemanggilan berkas koneksi menggunakan require_once("koneksi.php"); 
 12. Menentukan Kueri SELECT pada Tabel Kontak: Menambahkan kueri SELECT pada index.php 
 13. Menambahkan $hasil = mysqli_query($koneksi, $sql);
 14. Memeriksa dan Menguji Keberhasilan Kueri SELECT: Menambahkan pemeriksaan if (!$hasil) setelah mysqli_query(). Menguji aplikasi dengan nama tabel sementara yang tidak tersedia dan memastikan pesan "Kueri SELECT gagal dijalankan." muncul, lalu mengembalikan nama tabel ke tbl_kontak_2611500006 dan menguji halaman utama kembali.
+15. Memeriksa Hasil Pengambilan Data: Menambahkan sementara var_dump($dataKontak) setelah perulangan while untuk memastikan data kontak berhasil tersimpan dalam larik. Hasil pengujian menampilkan dua baris data, kemudian kode pengujian sementara dihapus setelah pemeriksaan.
