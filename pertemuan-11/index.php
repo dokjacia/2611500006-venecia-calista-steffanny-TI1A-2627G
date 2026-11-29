@@ -14,7 +14,11 @@ $hasil = mysqli_query($koneksi, $sql);
 if (!$hasil) {
     die("Kueri SELECT gagal dijalankan.");
 }
-
+// P11: Mengambil hasil kueri sebagai larik asosiatif.
+$dataKontak = [];
+while ($baris = mysqli_fetch_assoc($hasil)) {
+$dataKontak[] = $baris;
+}
 // Catatan: Output echo di bawah ini hanya untuk testing, pastikan tidak mengganggu tampilan utama
 //echo "<h1>hai disana</h1>";
 /*echo bersihkan("<style>* { font-weight: bolder; }</style>");
