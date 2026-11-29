@@ -1,6 +1,9 @@
 <?php
-session_start();
-include("fungsi.php");
+#dimatikan pada P11
+#session_start();
+require_once("fungsi.php"); #Penggunaan require_once() memastikan berkas tersebut tersedia dan tidak
+dimuat berulang kali.
+#P11
 require_once("koneksi.php");
 // Catatan: Output echo di bawah ini hanya untuk testing, pastikan tidak mengganggu tampilan utama
 echo "<h1>hai disana</h1>";
