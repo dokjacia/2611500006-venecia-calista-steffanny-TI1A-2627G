@@ -1,7 +1,7 @@
 <?php
 session_start();
 include("fungsi.php");
-
+require_once("koneksi.php");
 // Catatan: Output echo di bawah ini hanya untuk testing, pastikan tidak mengganggu tampilan utama
 echo "<h1>hai disana</h1>";
 /*echo bersihkan("<style>* { font-weight: bolder; }</style>");
