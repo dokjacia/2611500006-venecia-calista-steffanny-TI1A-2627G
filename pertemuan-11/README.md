@@ -10,3 +10,6 @@ pada p11, yang saya lakukan adalah:
 6. membuat file uji_koneksi.php dan menguji tampilan dan hasilnya berhasil: Bikin file sementara uji_koneksi.php buat ngecek tulisan "Koneksi ke basis data berhasil.", habis itu dihapus
 7. Tes gagal: Sengaja salahin nama $database di koneksi.php buat mastiin pesan gagalnya muncul, abis itu balikin lagi nama database yang bener.
 8. memastikan koneksi.php udah ada di folder index.php dan penulisan require_once("koneksi.php"); sudah benar.
+9. Menonaktifkan atau memberi tanda komentar pada baris session_start();.
+Memuat berkas fungsi.php dengan require_once("fungsi.php");.
+Menambahkan pemanggilan berkas koneksi menggunakan require_once("koneksi.php"); agar variabel $koneksi bisa dipakai di halaman utama.
