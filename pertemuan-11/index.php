@@ -1,12 +1,16 @@
 <?php
 #dimatikan pada P11
 #session_start();
+
 require_once("fungsi.php"); 
 #Penggunaan require_once() memastikan berkas tersebut tersedia dan tidak dimuat berulang kali.
 #P11
 require_once("koneksi.php");
+
+$hasil = mysqli_query($koneksi, $sql);
 // P11: Mengambil data kontak dari basis data menggunakan operasi READ.
 $sql = "SELECT * FROM tbl_kontak_2611500006";
+
 // Catatan: Output echo di bawah ini hanya untuk testing, pastikan tidak mengganggu tampilan utama
 //echo "<h1>hai disana</h1>";
 /*echo bersihkan("<style>* { font-weight: bolder; }</style>");
