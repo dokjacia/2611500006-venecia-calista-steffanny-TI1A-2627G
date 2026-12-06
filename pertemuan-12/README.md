@@ -14,3 +14,4 @@ pada p12, yang saya lakukan adalah:
 9. Menyiapkan kueri INSERT untuk menyimpan data kontak ke tabel.
 10. Menyiapkan statement INSERT menggunakan `mysqli_prepare()`.
 11. Mengikat parameter kueri INSERT menggunakan `mysqli_stmt_bind_param()`.
+12. setelah diuji dan memasuk data di http://localhost/pwd/TI1A/2611500006-venecia-calista-steffanny-TI1A-2627G/pertemuan-12/index.php#contact hasilnya data tersebut dapat di tampilkan data kontak pada bagian bawah halaman dan dapat terkirim ke phpmyadmin dan muncul pada bagian tbl_kontak_2611500006
