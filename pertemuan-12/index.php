@@ -1,6 +1,6 @@
 <?php
-#dimatikan pada P11
-#session_start();
+// P12: Mengaktifkan session sebelum memuat berkas atau mengeluarkan HTML.
+session_start();
 
 require_once("fungsi.php"); 
 #Penggunaan require_once() memastikan berkas tersebut tersedia dan tidak dimuat berulang kali.
