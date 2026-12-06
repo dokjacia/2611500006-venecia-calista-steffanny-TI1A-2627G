@@ -8,3 +8,4 @@ pada p12, yang saya lakukan adalah:
 3. tabel tbl_kontak_2611500006, kesesuaian struktur sembilan atribut, serta hasil pemeriksaan bahwa data kontak berhasil ditampilkan melalui tab Browse
 4. Mengaktifkan kembali session pada bagian awal `index.php` dengan pemanggilan `session_start()` sebelum berkas PHP lain dimuat dan HTML dikeluarkan.
 5. Menguji pemrosesan POST pada formulir menggunakan `$_SERVER["REQUEST_METHOD"]`. Data diproses jika metode request adalah POST.
+6. Mengambil dan menormalisasi data formulir menggunakan `$_POST`, `trim()`, dan `(string)`.
