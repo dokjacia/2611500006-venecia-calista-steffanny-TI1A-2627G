@@ -35,7 +35,11 @@ function ambilTeks(string $kunci): string {
 }
 
 // P7: Memproses data formulir dan menyimpannya ke dalam session.
+// P12: Mengambil dan memvalidasi data formulir.
+$errors = [];
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
+// Pemrosesan data formulir dilakukan di dalam blok ini.
+}
     $nama = trim((string) ($_POST["nama"] ?? ""));
     $email = trim((string) ($_POST["email"] ?? ""));
     $semesterForm = trim((string) ($_POST["semester"] ?? ""));
