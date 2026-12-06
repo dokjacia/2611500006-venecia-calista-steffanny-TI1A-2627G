@@ -15,3 +15,5 @@ pada p12, yang saya lakukan adalah:
 10. Menyiapkan statement INSERT menggunakan `mysqli_prepare()`.
 11. Mengikat parameter kueri INSERT menggunakan `mysqli_stmt_bind_param()`.
 12. setelah diuji dan memasuk data di http://localhost/pwd/TI1A/2611500006-venecia-calista-steffanny-TI1A-2627G/pertemuan-12/index.php#contact hasilnya data tersebut dapat di tampilkan data kontak pada bagian bawah halaman dan dapat terkirim ke phpmyadmin dan muncul pada bagian tbl_kontak_2611500006
+13. Menyimpan data formulir ke `$_SESSION["old_input"]` ketika validasi atau penyimpanan gagal, lalu membacanya kembali setelah pengalihan agar nilai sebelumnya tetap terisi pada input, radio, checkbox, pilihan program studi, dan textarea.
+14. Mengamankan nilai formulir yang ditampilkan kembali menggunakan `htmlspecialchars(..., ENT_QUOTES, "UTF-8")`. Pesan kesalahan dan keberhasilan ditampilkan menggunakan fungsi `bersihkan()` dari `fungsi.php`.
