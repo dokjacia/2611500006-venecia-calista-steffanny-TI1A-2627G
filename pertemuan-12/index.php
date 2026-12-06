@@ -126,13 +126,24 @@ $errors[] = "Pilih minimal satu topik yang diminati.";
 
 // Menggabungkan pilihan minat menjadi satu teks.
 $minat = implode(", ", $minatValid);
+
 // Menyiapkan kueri INSERT.
 $sqlInsert = "INSERT INTO tbl_kontak_nim
 
 (nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan)
 VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
 
-    // PERUBAHAN 1: Menyimpan semua data ke dalam SATU array di dalam session
+$stmt = mysqli_prepare($koneksi, $sqlInsert);
+if ($stmt) {
+// Pengikatan parameter dan eksekusi statement.
+} else {
+$_SESSION["form_errors"] = [
+"Kueri penyimpanan data gagal disiapkan."
+];
+$_SESSION["old_input"] = $oldInput;
+unset($_SESSION["status_validasi"]);
+} 
+// PERUBAHAN 1: Menyimpan semua data ke dalam SATU array di dalam session
     $_SESSION["form_data"] = [
         "nama"        => $nama,
         "email"       => $email,

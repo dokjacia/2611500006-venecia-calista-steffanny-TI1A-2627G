@@ -11,3 +11,5 @@ pada p12, yang saya lakukan adalah:
 6. Mengambil dan menormalisasi data formulir menggunakan `$_POST`, `trim()`, dan `(string)`.
 7. Menambahkan validasi agar data formulir yang dikirim sesuai.
 8. Menggabungkan pilihan topik menjadi satu teks sebelum disimpan.
+9. Menyiapkan kueri INSERT untuk menyimpan data kontak ke tabel.
+10. Menyiapkan statement INSERT menggunakan `mysqli_prepare()`.
