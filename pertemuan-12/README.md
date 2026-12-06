@@ -13,3 +13,4 @@ pada p12, yang saya lakukan adalah:
 8. Menggabungkan pilihan topik menjadi satu teks sebelum disimpan.
 9. Menyiapkan kueri INSERT untuk menyimpan data kontak ke tabel.
 10. Menyiapkan statement INSERT menggunakan `mysqli_prepare()`.
+11. Mengikat parameter kueri INSERT menggunakan `mysqli_stmt_bind_param()`.
