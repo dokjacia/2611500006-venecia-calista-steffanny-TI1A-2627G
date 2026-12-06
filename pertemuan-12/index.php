@@ -148,6 +148,7 @@ if ($stmt) {
         $prodi,
         $pesan
     );
+
     // Menjalankan kueri INSERT.
 if (mysqli_stmt_execute($stmt)) {
 $_SESSION["status_validasi"] =
@@ -161,6 +162,7 @@ $_SESSION["form_errors"] = [
 $_SESSION["old_input"] = $oldInput;
 unset($_SESSION["status_validasi"]);
 }
+mysqli_stmt_close($stmt);
 } else {
 $_SESSION["form_errors"] = [
 "Kueri penyimpanan data gagal disiapkan."
