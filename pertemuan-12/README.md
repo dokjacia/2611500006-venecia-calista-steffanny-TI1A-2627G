@@ -9,3 +9,5 @@ pada p12, yang saya lakukan adalah:
 4. Mengaktifkan kembali session pada bagian awal `index.php` dengan pemanggilan `session_start()` sebelum berkas PHP lain dimuat dan HTML dikeluarkan.
 5. Menguji pemrosesan POST pada formulir menggunakan `$_SERVER["REQUEST_METHOD"]`. Data diproses jika metode request adalah POST.
 6. Mengambil dan menormalisasi data formulir menggunakan `$_POST`, `trim()`, dan `(string)`.
+7. Menambahkan validasi agar data formulir yang dikirim sesuai.
+8. Menggabungkan pilihan topik menjadi satu teks sebelum disimpan.
