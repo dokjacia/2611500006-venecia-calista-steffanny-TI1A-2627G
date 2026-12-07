@@ -191,24 +191,44 @@ Tidak ada.
 
 ## G.4 Pengujian Prefill Radio, Checkbox, dan Select
 **Data pilihan pada record yang diuji:**
-- ID record: [Isi ID record]
-- Jenis pesan: [Pertanyaan/Saran]
-- Minat: [Isi pilihan minat]
-- Program studi: [Sistem Informasi/Teknik Informatika]
+- ID record: [1]
+- Jenis pesan: [Saran]
+- Minat: [CSS]
+- Program studi: [Teknik Informatika]
 **Hasil pemeriksaan formulir edit:**
 | Elemen | Data pada record | Hasil tampilan |
 | -------------------- | ----------------------- | --------------------- |
-| Radio jenis pesan | [Nilai record] | [ Sesuai/Tidak sesuai] |
-| Checkbox HTML | [Dipilih/Tidak dipilih] | [Sesuai/Tidak sesuai] |
-| Checkbox CSS | [Dipilih/Tidak dipilih] | [Sesuai/Tidak sesuai] |
-| Select program studi | [Nilai record] | [Sesuai/Tidak sesuai] |
+| Radio jenis pesan | [Nilai record] | [ SesuaI] |
+| Checkbox HTML | [Dipilih/Tidak dipilih] | [Sesuai] |
+| Checkbox CSS | [Dipilih/Tidak dipilih] | [Sesuai] |
+| Select program studi | [Nilai record] | [Sesuai] |
 **Pemeriksaan formulir tambah:**
-- Radio jenis pesan: [Sesuai/Belum sesuai]
-- Checkbox minat: [Sesuai/Belum sesuai]
-- Select program studi: [Sesuai/Belum sesuai]
+- Radio jenis pesan: [Sesuai]
+- Checkbox minat: [Sesuai]
+- Select program studi: [Sesuai]
 **Catatan hasil pengujian:**
-[Tuliskan hasil aktual. Jelaskan apakah pilihan yang ditampilkan pada formulir edit sesuai dengan
-data record dan apakah mekanisme old input pada formulir tambah tetap berfungsi.]
-**Status pengujian:** [Berhasil/Belum berhasil]
+[ilihan pada formulir edit sesuai dengan data record ID 1. Pada formulir tambah, pilihan yang dimasukkan tetap terisi kembali setelah validasi gagal.]
+**Status pengujian:** [Berhasil]
 **Catatan kendala:**
 [Tuliskan kendala yang ditemukan atau "Tidak ada".]
+
+Catat hasil pemeriksaan aktual pada pertemuan - 13 \ README.md.
+## G.5 Pengujian Mode Formulir Tambah dan Edit
+### 1. Mode Tambah
+- Tombol Kirim: [Ditampilkan]
+- Tombol Batal: [Ditampilkan]
+- Validasi JavaScript: [Berfungsi]
+### 2. Mode Edit
+- Data awal formulir: [Sesuai]
+- Tombol Kirim: [Tidak ditampilkan]
+- Tombol Batal: [Tidak ditampilkan]
+- Keterangan penyimpanan perubahan P14: [Ditampilkan]
+- Pengiriman formulir edit: [Dicegah]
+**Catatan hasil pengujian:**
+[ Mode tambah menampilkan tombol dan validasi JavaScript menampilkan pesan saat formulir kosong dikirim. Mode edit menampilkan data record dan keterangan bahwa penyimpanan perubahan dilakukan pada P14; tombol tidak ditampilkan dan pengiriman formulir dicegah dan muncul tulisan ]["formulir edit sedang dalam tahap penyajian data. Penyimpanan perubahan akan diterapkan pada P14]
+**Batas implementasi P13:**
+Formulir edit belum memiliki mekanisme penyimpanan perubahan. Operasi UPDATE akan dikembangkan
+pada P14.
+**Status pengujian:** [Berhasil]
+**Catatan kendala:**
+["Tidak ada".]
