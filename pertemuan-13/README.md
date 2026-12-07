@@ -126,3 +126,22 @@ SELECT * FROM tbl_kontak_nim WHERE id = ?
 **Status pengujian:** [Berhasil]
 **Catatan kendala:**
 ["Tidak ada".]
+
+## G.1 Penentuan Sumber Nilai Formulir
+**Variabel yang digunakan:**
+| Variabel | Fungsi |
+| ------------------ | ---------------------------------------------------------- |
+| `$modeEdit` | Menentukan apakah URL memuat parameter `id` |
+| `$recordDitemukan` | Menentukan apakah record berhasil diperoleh melalui SELECT |
+| `$nilaiForm` | Menentukan sumber nilai awal formulir |
+| `$oldInput` | Mempertahankan masukan sebelumnya pada formulir tambah |
+**Hasil pemeriksaan kode:**
+- Kode pengambilan `$oldInput` dari session: Tetap tersedia
+- Deklarasi `$modeEdit`: Sesuai
+- Deklarasi `$recordDitemukan`: Sesuai
+- Penentuan `$nilaiForm`: Sesuai
+**Catatan hasil pemeriksaan:**
+Saat diuji dengan URL `?id=1`, formulir menampilkan kembali data record ID 1, termasuk pilihan topik. Tanpa parameter `id`, formulir tambah tetap kosong. Pengujian validasi gagal juga memastikan nilai sebelumnya dari session tetap terisi. Nilai formulir dibaca melalui `$nilaiForm`, dengan `$oldInput` tetap dipertahankan untuk formulir tambah.
+**Status pemeriksaan:** Sesuai
+**Catatan kendala:**
+Tidak ada.
