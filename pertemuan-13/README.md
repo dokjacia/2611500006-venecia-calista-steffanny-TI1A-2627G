@@ -44,3 +44,18 @@ Halaman aplikasi P13 dapat diakses melalui localhost. Bagian formulir kontak dan
 **Status pemeriksaan:** Berhasil
 **Catatan kendala:**
 Tidak ada.
+
+## B.3 Pemeriksaan Basis Data dan Tabel Kontak
+- Nama basis data: db_pwd_2611500006
+- Nama tabel: tbl_kontak_2611500006
+- Atribut primary key: id
+- Tipe data id: INT
+- AUTO_INCREMENT: Ya
+- Jumlah record saat pemeriksaan: 4
+- Record yang tersedia untuk pengujian: ID 1, 2, 3, dan 5
+Hasil pemeriksaan:
+- Basis data tersedia: Ya
+- Tabel kontak tersedia: Ya
+- Primary key dan AUTO_INCREMENT sesuai: Ya (berdasarkan struktur pada berkas SQL P13)
+- Record kontak tersedia: Ya
+Catatan: Halaman aplikasi P13 berhasil membaca dan menampilkan empat record dari tabel kontak. ID yang tampil adalah 1, 2, 3, dan 5. Tidak ditemukan kendala pada pemeriksaan ini.
