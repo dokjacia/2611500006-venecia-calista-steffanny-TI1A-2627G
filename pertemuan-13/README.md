@@ -90,6 +90,39 @@ yang dipilih dan tampilan diarahkan ke bagian formulir Kontak.]
 - ID tidak valid: `index.php?id=0#contact`
 **Catatan hasil pengujian:**
 [bilangan 4,9,dll masih menampilkan formulir kosong dan tidak ada tulisan id tidak valid dan data dgn id tsb masih kosong karena memang belom ada di tambahkan,sedangkan id='0' id-'abc' menampilkan tulisan id tidak valid ]
-**Status pengujian:** [Berhasil/Belum berhasil]
+**Status pengujian:** [Berhasil]
 **Catatan kendala:**
-[Tuliskan kendala yang ditemukan atau "Tidak ada".]
+["Tidak ada".]
+
+## F.7 Pengujian Pengambilan Satu Record Menggunakan MySQLi Prepared Statement
+### 1. Kueri SELECT
+Kueri yang digunakan untuk mengambil satu record berdasarkan primary key:
+```sql
+SELECT * FROM tbl_kontak_nim WHERE id = ?
+```
+### 2. Penggunaan MySQLi Prepared Statement
+- `mysqli_prepare()`: menyiapkan statement SELECT.
+- `mysqli_stmt_bind_param()`: mengikat parameter ID menggunakan tipe `i` (integer).
+- `mysqli_stmt_execute()`: menjalankan statement.
+- `mysqli_stmt_get_result()`: mengambil hasil kueri.
+- `mysqli_fetch_assoc()`: mengambil satu record dalam bentuk larik asosiatif.
+- `mysqli_free_result()`: melepaskan hasil kueri.
+- `mysqli_stmt_close()`: menutup statement.
+### 3. Penanganan Kondisi
+| Kondisi | Pesan aplikasi |
+| ------------------------- | ---------------------------------------- |
+| Persiapan statement gagal | Kueri pengambilan data gagal disiapkan. |
+| Eksekusi kueri gagal | Kueri pengambilan data gagal dijalankan. |
+| Hasil kueri gagal dibaca | Hasil pengambilan data gagal dibaca. |
+| Record tidak ditemukan | Data dengan ID tersebut tidak ditemukan. |
+| Record ditemukan | Data berhasil ditemukan. |
+### 4. Hasil Pengujian
+| ID yang Diuji | Kondisi Record | Pesan Aktual | Hasil |
+| ------------- | --------------------- | ---------------------------- | --------------------- |
+| 5 | Record tersedia | [Data berhasil ditemukan.] | [Sesuai] |
+| 4 | Record tidak tersedia | [Data dengan ID tersebut tidak ditemukan.] | [Sesuai] |
+### 5. Catatan Hasil Pengujian
+[Saat diuji dengan ID 5, muncul pesan “Data berhasil ditemukan.” Saat diuji dengan ID 4 yang tidak tersedia, muncul pesan “Data dengan ID tersebut tidak ditemukan.” Kedua pengujian merespons tanpa galat PHP.]
+**Status pengujian:** [Berhasil]
+**Catatan kendala:**
+["Tidak ada".]
