@@ -167,3 +167,24 @@ Pada mode edit, nilai minat dari database dipisahkan berdasarkan koma, spasinya 
 **Status pemeriksaan:** Sesuai
 **Catatan kendala:**
 Tidak ada.
+
+## G.3 Penerapan Nilai Awal pada Input dan Textarea
+**Elemen formulir yang diperbarui:**
+| Elemen | Sumber nilai | Pengamanan keluaran |
+| -------- | ------------------------ | ------------------- |
+| Nama | `$nilaiForm["nama"]` | `bersihkan()` |
+| Email | `$nilaiForm["email"]` | `bersihkan()` |
+| Semester | `$nilaiForm["semester"]` | `bersihkan()` |
+| Tanggal | `$ nilaiForm["tanggal"]` | `bersihkan()` |
+| Pesan | `$nilaiForm["pesan"]` | `bersihkan()` |
+**Hasil pemeriksaan kode:**
+- Input nama: [Sesuai]
+- Input email: [Sesuai]
+- Input semester: [Sesuai]
+- Input tanggal: [Sesuai]
+- Textarea pesan: [Sesuai]
+**Catatan hasil pemeriksaan:**
+[elima elemen menggunakan nilai dari $nilaiForm dan fungsi bersihkan() untuk mengamankan output. Pengujian dengan ?id=1 menampilkan nilai record pada formulir dengan benar.]
+**Status pemeriksaan:** [Sesuai]
+**Catatan kendala:**
+["Tidak ada".]

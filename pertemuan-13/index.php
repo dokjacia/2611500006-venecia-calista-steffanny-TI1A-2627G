@@ -410,19 +410,19 @@ switch ($programStudi) {
             <form id="contactForm" class="js-contact-form" data-validation="contact" action="index.php" method="post" novalidate>
                 <div class="form-group">
                     <label for="nama">Nama Lengkap</label><br />
-                    <input class="input-form" type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" minlength="3" maxlength="50" value="<?= htmlspecialchars((string) ($nilaiForm["nama"] ?? ""), ENT_QUOTES, "UTF-8") ?>" required />
+                    <input class="input-form" type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" minlength="3" maxlength="50" value="<?= bersihkan($nilaiForm["nama"] ?? "") ?>" required />
                 </div>
                 <div class="form-group">
                     <label for="email">Email</label><br />
-                    <input class="input-form" type="email" id="email" name="email" placeholder="nama@email.com" value="<?= htmlspecialchars((string) ($nilaiForm["email"] ?? ""), ENT_QUOTES, "UTF-8") ?>" required />
+                    <input class="input-form" type="email" id="email" name="email" placeholder="nama@email.com" value="<?= bersihkan($nilaiForm["email"] ?? "") ?>" required />
                 </div>
                 <div class="form-group">
                     <label for="semester">Semester</label><br />
-                    <input class="input-form" type="number" id="semester" name="semester" min="1" max="14" value="<?= htmlspecialchars((string) ($nilaiForm["semester"] ?? ""), ENT_QUOTES, "UTF-8") ?>" required />
+                    <input class="input-form" type="number" id="semester" name="semester" min="1" max="14" value="<?= bersihkan($nilaiForm["semester"] ?? "") ?>" required />
                 </div>
                 <div class="form-group">
                     <label for="tanggal">Tanggal Kunjungan</label><br />
-                    <input class="input-form" type="date" id="tanggal" name="tanggal" value="<?= htmlspecialchars((string) ($nilaiForm["tanggal"] ?? ""), ENT_QUOTES, "UTF-8") ?>" required />
+                    <input class="input-form" type="date" id="tanggal" name="tanggal" value="<?= bersihkan($nilaiForm["tanggal"] ?? "") ?>" required />
                 </div>
                 <div class="form-group">
                     <p>Jenis Pesan</p>
@@ -448,7 +448,7 @@ switch ($programStudi) {
                 </div>
                 <div class="form-group">
                     <label for="pesan">Pesan</label><br />
-                    <textarea class="input-form" id="pesan" name="pesan" maxlength="300" placeholder="Tulis pesan Anda" required><?= htmlspecialchars((string) ($nilaiForm["pesan"] ?? ""), ENT_QUOTES, "UTF-8") ?></textarea>
+                    <textarea class="input-form" id="pesan" name="pesan" maxlength="300" placeholder="Tulis pesan Anda" required><?= bersihkan($nilaiForm["pesan"] ?? "") ?></textarea>
                 </div>
                 <button type="submit">Kirim</button>
                 <button type="reset">Batal</button>
