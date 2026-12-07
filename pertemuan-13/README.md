@@ -51,11 +51,28 @@ Tidak ada.
 - Atribut primary key: id
 - Tipe data id: INT
 - AUTO_INCREMENT: Ya
-- Jumlah record saat pemeriksaan: 4
-- Record yang tersedia untuk pengujian: ID 1, 2, 3, dan 5
+- Jumlah record saat pemeriksaan: [4]
+- Record yang tersedia untuk pengujian: [1,2,3,5]
+
 Hasil pemeriksaan:
 - Basis data tersedia: Ya
 - Tabel kontak tersedia: Ya
-- Primary key dan AUTO_INCREMENT sesuai: Ya (berdasarkan struktur pada berkas SQL P13)
+- Primary key dan AUTO_INCREMENT sesuai: Ya
 - Record kontak tersedia: Ya
-Catatan: Halaman aplikasi P13 berhasil membaca dan menampilkan empat record dari tabel kontak. ID yang tampil adalah 1, 2, 3, dan 5. Tidak ditemukan kendala pada pemeriksaan ini.
+Catatan: [Data berhasil dibaca dari tabel. Tidak ditemukan kendala..]
+
+## D.3 Pengujian Tautan Edit dan Pengiriman Primary Key
+**Hasil pemeriksaan tautan Edit:**
+| ID Record | Tautan Edit | Parameter ID pada URL | Hasil |
+| --- | --- | --- | --- |
+| 1 | Dipilih | `id=1` | [Sesuai] |
+| 5 | Dipilih | `id=5` | [Sesuai] |
+**Contoh URL yang dihasilkan:**
+- Record ID 1: `http://localhost/pwd/TI1A/2611500006-venecia-calista-steffanny-TI1A-2627G/pertemuan-13/index.php?id=1#contact`
+- Record ID 5: `http://localhost/pwd/TI1A/2611500006-venecia-calista-steffanny-TI1A-2627G/pertemuan-13/index.php?id=5#contact`
+**Catatan hasil pengujian:**
+[nilai parameter ID pada URL sesuai dengan ID record
+yang dipilih dan tampilan diarahkan ke bagian formulir Kontak.]
+**Status pengujian:** [Berhasil]
+**Catatan kendala:**
+["Tidak ada".]
