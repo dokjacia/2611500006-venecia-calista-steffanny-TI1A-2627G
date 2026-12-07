@@ -145,3 +145,25 @@ Saat diuji dengan URL `?id=1`, formulir menampilkan kembali data record ID 1, te
 **Status pemeriksaan:** Sesuai
 **Catatan kendala:**
 Tidak ada.
+
+## G. 2 Pengolahan Data Minat untuk Checkbox
+**Kode pengolahan:**
+```php
+$minatForm = $recordDitemukan
+    ? array_map("strtoupper", array_map("trim", explode(",", $dataEdit["minat"])))
+    : ($oldInput["minat"] ?? []);
+```
+**Hasil pemeriksaan kode:**
+- Sumber data mode edit: `$dataEdit["minat"]`
+- Pemisah data: koma (`,`)
+- Fungsi pemisah teks: `explode()`
+- Fungsi penghapus spasi: `array_map("trim", ...)`
+- Sumber data mode tambah: `$oldInput["minat"]`
+**Contoh perubahan data:**
+Data teks: `HTML, CSS`
+Hasil larik: `["HTML", "CSS"]`
+**Catatan hasil pemeriksaan:**
+Pada mode edit, nilai minat dari database dipisahkan berdasarkan koma, spasinya dibersihkan, lalu hurufnya dinormalkan menjadi kapital agar cocok dengan nilai checkbox. Pengujian record ID 1 menunjukkan checkbox CSS terpilih. Pada mode tambah, nilai minat tetap menggunakan `$oldInput["minat"]`.
+**Status pemeriksaan:** Sesuai
+**Catatan kendala:**
+Tidak ada.

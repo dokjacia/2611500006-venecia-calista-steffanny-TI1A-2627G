@@ -265,10 +265,9 @@ unset($_SESSION["form_errors"], $_SESSION["status_validasi"], $_SESSION["old_inp
 $modeEdit = isset($_GET["id"]);
 $recordDitemukan = ($dataEdit !== null);
 $nilaiForm = $recordDitemukan ? $dataEdit : $oldInput;
-$minatForm = $nilaiForm["minat"] ?? [];
-if (is_string($minatForm)) {
-    $minatForm = array_map("strtoupper", array_map("trim", explode(",", $minatForm)));
-}
+$minatForm = $recordDitemukan
+    ? array_map("strtoupper", array_map("trim", explode(",", $dataEdit["minat"])))
+    : ($oldInput["minat"] ?? []);
 $minatForm = is_array($minatForm) ? $minatForm : [];
 
 // Mengamankan data sebelum ditampilkan kembali ke halaman HTML.
