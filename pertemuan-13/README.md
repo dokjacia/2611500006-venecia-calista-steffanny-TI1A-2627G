@@ -76,3 +76,20 @@ yang dipilih dan tampilan diarahkan ke bagian formulir Kontak.]
 **Status pengujian:** [Berhasil]
 **Catatan kendala:**
 ["Tidak ada".]
+
+## E.4 Pengujian Penerimaan dan Validasi Primary Key melalui GET
+**Hasil pengujian:**
+| Parameter ID | Kondisi yang Diuji | Hasil Aktual |
+| ------------ | ------------------------ | ------------------------ |
+| `9` | Bilangan bulat positif | [Lolos validasi] |9 | Bilangan bulat positif | Lolos validasi; record ID 9 tidak tersedia, formulir tetap kosong
+| `abc` | Bukan bilangan bulat | [Ditolak] |
+| `0` | Di bawah batas minimal 1 | [Ditolak] |
+**Contoh URL yang diuji:**
+- ID valid: `index.php?id=9#contact`
+- ID tidak valid: `index.php?id=abc#contact`
+- ID tidak valid: `index.php?id=0#contact`
+**Catatan hasil pengujian:**
+[bilangan 4,9,dll masih menampilkan formulir kosong dan tidak ada tulisan id tidak valid dan data dgn id tsb masih kosong karena memang belom ada di tambahkan,sedangkan id='0' id-'abc' menampilkan tulisan id tidak valid ]
+**Status pengujian:** [Berhasil/Belum berhasil]
+**Catatan kendala:**
+[Tuliskan kendala yang ditemukan atau "Tidak ada".]
