@@ -35,12 +35,14 @@ function ambilTeks(string $kunci): string {
 }
 
 // P7: Memproses data formulir dan menyimpannya ke dalam session.
+
 // P12: Mengambil dan memvalidasi data formulir.
 $errors = [];
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
 // Pemrosesan data formulir dilakukan di dalam blok ini.
-//Pada berkas index.php , perhatikan kode pengambilan data berikut:
+
 // Mengambil data teks dari formulir.
+#p12
 $nama = is_string($_POST["nama"] ?? null)
 ? trim($_POST["nama"])
 : "";
