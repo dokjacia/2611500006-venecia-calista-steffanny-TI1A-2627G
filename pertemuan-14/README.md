@@ -103,3 +103,15 @@ Formulir edit dikirim melalui POST. Peladen memvalidasi aksi, ID, keberadaan rec
 **Status pembelajaran:** Selesai
 **Perubahan kode:** Belum ada. Pembahasan bagian C berfokus pada pemahaman konsep dan alur
 pengembangan P14.
+
+## D.1 Pemeriksaan Struktur Formulir Edit
+- Berkas yang diperiksa: `index.php`
+- Elemen formulir: `#contactForm`
+- Metode formulir: `POST`
+- Tujuan pengiriman: `index.php`
+- Pencegahan pengiriman pada mode edit: [Ditemukan]
+- Data lama pada formulir edit: [Ditampilkan]
+- Tombol formulir tambah: [Tersedia]
+**Hasil pemeriksaan aktual:**
+[masih bisa mode tambah yaitu kirim/batal namun pada mode edit hanya bisa ubah namun belom bisa mengirimkan dikarenakan tombol belum ditambahkan]
+**Status pemeriksaan:** [Selesai]
