@@ -63,6 +63,25 @@ P14.
 - Penyajian data kontak: [Data berhasil ditampilkan]
 **Catatan hasil pemeriksaan:**
 Direktori `pertemuan-14/` tersedia dengan berkas `index.php`, `fungsi.php`, `koneksi.php`, `script.js`, `style.css`, dan `README.md`, berkas SQL basis data, serta direktori `img/`. Apache dan MySQL tercatat berjalan. Halaman utama dapat diakses dan data kontak berhasil ditampilkan dari basis data.
-**Status pemeriksaan:** [Berhasil/Belum berhasil]
+**Status pemeriksaan:** [Berhasil]
 **Catatan kendala:**
-[Tuliskan kendala yang ditemukan atau "Tidak ada".]
+["Tidak ada".]
+
+## B.3 Pemeriksaan Basis Data dan Tabel Kontak
+- Nama basis data: `db_pwd_2611500006`
+- Nama tabel: `tbl_kontak_2611500006`
+- Atribut primary key: `id`
+- Tipe data `id`: `INT`
+- `AUTO_INCREMENT`: Ya
+- Jumlah record pada berkas SQL: 6
+- Record yang tersedia pada berkas SQL: ID 1, 2, 3, 5, 6, dan 7
+**Hasil pemeriksaan:**
+- Basis data tercantum pada berkas SQL: Ya
+- Tabel kontak tercantum pada berkas SQL: Ya
+- Struktur tabel dan kolom tersedia pada berkas SQL: Ya
+- Primary key `id` dan `AUTO_INCREMENT` terdefinisi: Ya
+- Record kontak tersedia pada berkas SQL: Ya
+**Catatan hasil pemeriksaan:**
+Berkas `db_pwd_2611500006.sql` berisi definisi tabel `tbl_kontak_2611500006` dengan primary key `id` bertipe `INT` dan `AUTO_INCREMENT`. Dump tersebut memuat 6 record dengan ID 1, 2, 3, 5, 6, dan 7. Jumlah dan isi pada server MySQL saat ini perlu dikonfirmasi melalui phpMyAdmin.
+**Status pemeriksaan:** Berhasil untuk pemeriksaan berkas SQL; kondisi server belum diverifikasi.
+**Catatan kendala:** Belum dilakukan pemeriksaan langsung terhadap database yang sedang berjalan.
