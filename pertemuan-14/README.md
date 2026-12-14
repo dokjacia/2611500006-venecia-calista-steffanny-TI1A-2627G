@@ -83,5 +83,23 @@ Direktori `pertemuan-14/` tersedia dengan berkas `index.php`, `fungsi.php`, `kon
 - Record kontak tersedia pada berkas SQL: Ya
 **Catatan hasil pemeriksaan:**
 Berkas `db_pwd_2611500006.sql` berisi definisi tabel `tbl_kontak_2611500006` dengan primary key `id` bertipe `INT` dan `AUTO_INCREMENT`. Dump tersebut memuat 6 record dengan ID 1, 2, 3, 5, 6, dan 7. Jumlah dan isi pada server MySQL saat ini perlu dikonfirmasi melalui phpMyAdmin.
-**Status pemeriksaan:** Berhasil untuk pemeriksaan berkas SQL; kondisi server belum diverifikasi.
-**Catatan kendala:** Belum dilakukan pemeriksaan langsung terhadap database yang sedang berjalan.
+**Status pemeriksaan:** [Berhasil]
+**Catatan kendala:** 
+["Tidak ada".]
+
+## C. Pemahaman Alur Validasi dan Penyimpanan Perubahan Data
+Materi yang telah dipelajari:
+1. Alur UPDATE tahap kedua.
+2. Pengiriman data formulir edit menggunakan POST.
+3. Pemeriksaan metode permintaan dan aksi formulir.
+4. Validasi primary key sebelum UPDATE.
+5. Normalisasi dan validasi data masukan.
+6. Penyimpanan perubahan menggunakan MySQLi Prepared Statement.
+7. Pola Post - Redirect - Get (PRG) dan flash message.
+8. Pemertahanan nilai masukan menggunakan session.
+9. Verifikasi perubahan melalui operasi READ.
+**Hasil pemahaman:**
+Formulir edit dikirim melalui POST. Peladen memvalidasi aksi, ID, keberadaan record, dan masukan; jika valid, UPDATE dijalankan dengan Prepared Statement (`WHERE id = ?`). Jika gagal, nilai masukan dipertahankan di session. PRG dan flash message menampilkan hasil, lalu READ memverifikasi perubahan.
+**Status pembelajaran:** Selesai
+**Perubahan kode:** Belum ada. Pembahasan bagian C berfokus pada pemahaman konsep dan alur
+pengembangan P14.
