@@ -411,6 +411,15 @@ switch ($programStudi) {
         <?= !$modeEdit ? 'data-validation="contact"' : '' ?>
         action="index.php" method="post" novalidate>
           
+        <form id="contactForm" class="js-contact-form ...
+            <?php if ($modeEdit && $recordDitemukan): ?>
+            <input type="hidden" name="aksi" value="update" />
+            <input type="hidden" name="id" value="<?= bersihkan($dataEdit["id"]); ?>" />
+            <?php elseif (!$modeEdit): ?>
+            <input type="hidden" name="aksi" value="tambah" />
+            <?php endif; ?>
+            <p class="form-feedback" ...
+
                 <div class="form-group">
                     <label for="nama">Nama Lengkap</label><br />
                     <input class="input-form" type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" minlength="3" maxlength="50" value="<?= bersihkan($nilaiForm["nama"] ?? "") ?>" required />
