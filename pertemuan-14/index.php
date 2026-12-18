@@ -86,6 +86,16 @@ mysqli_stmt_close($stmtEdit);
 // P12: Mengambil dan memvalidasi data formulir.
 $errors = [];
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
+    // P14
+$aksiForm = is_string($_POST["aksi"] ?? null) ? $_POST["aksi"] : "";
+$idUpdate = null;
+// P14: Memastikan aksi formulir sesuai dengan operasi yang diizinkan.
+if (!in_array($aksiForm, ["tambah", "update"], true)) {
+$_SESSION["form_errors"] = ["Aksi formulir tidak valid. Tidak ada perubahan data yang dilakukan."];
+$_SESSION["blokir_form"] = true;
+header("Location: index.php#contact");
+exit;
+}
 // Pemrosesan data formulir dilakukan di dalam blok ini.
 //Pada berkas index.php , perhatikan kode pengambilan data berikut:
 // Mengambil data teks dari formulir.

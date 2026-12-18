@@ -166,3 +166,15 @@ pada tahap berikutnya.
 **Hasil pemeriksaan aktual:**
 [Pemeriksaan $_SERVER["REQUEST_METHOD"] === "POST" tersedia di sekitar baris 88 dan.]
 **Status:** [Selesai]
+
+## E.2 Pemeriksaan Aksi Formulir
+- Berkas: `index.php`
+- Variabel aksi: `$aksiForm`
+- Nilai yang diizinkan: `tambah` dan `update`
+- Pemeriksaan menggunakan: `in_array()`
+- Penanganan aksi tidak valid: Session, redirect, dan `exit`.
+**Hasil pemeriksaan aktual:**
+[Kode memeriksa $aksiForm menggunakan in_array() dan menerima nilai tambah atau update, sesuai dengan nilai pada input tersembunyi formulir. Aksi tidak valid ditangani dengan session, redirect, dan exit..]
+**Status:** [Selesai]
+**Catatan kendala:**
+["Tidak ada".]
