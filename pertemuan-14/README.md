@@ -144,16 +144,25 @@ pada tahap berikutnya.
 
 ## D.4 Pemisahan Tombol Formulir Tambah dan Edit
 **Hasil pemeriksaan formulir tambah:**
-- Tombol Kirim: [Ditampilkan/Tidak ditampilkan]
-- Tombol Batal: [Ditampilkan/Tidak ditampilkan]
+- Tombol Kirim: [Ditampilkan]
+- Tombol Batal: [Ditampilkan]
 **Hasil pemeriksaan formulir edit:**
-- Tombol Simpan Perubahan: [Ditampilkan/Tidak ditampilkan]
-- Tautan Batal: [Ditampilkan/Tidak ditampilkan]
-- Tujuan tautan Batal: [Sesuai/Tidak sesuai]
+- Tombol Simpan Perubahan: [Ditampilkan]
+- Tautan Batal: [Ditampilkan]
+- Tujuan tautan Batal: [Sesuai]
 **Hasil pemeriksaan record tidak ditemukan:**
-- Tombol pengiriman formulir: [Tidak ditampilkan/Masih ditampilkan]
+- Tombol pengiriman formulir: [Tidak ditampilkan]
 **Catatan hasil pengujian:**
-[Tuliskan hasil aktual pemeriksaan mode tambah dan edit.]
-**Status:** [Selesai/Belum selesai]
+[Tombol dan tautan ditampilkan sesuai mode formulir. Jika record edit tidak ditemukan, tombol pengiriman tidak ditampilkan..]
+**Status:** [Selesai]
 **Catatan kendala:**
 ["Tidak ada".]
+
+## E.1 Pemeriksaan Metode Permintaan
+- Berkas: `index.php`
+- Pemeriksaan: `$_SERVER["REQUEST_METHOD"] === "POST"`
+- Kondisi pemeriksaan: [Tetap tersedia]
+- Posisi pemeriksaan: Sebelum pemrosesan data formulir.
+**Hasil pemeriksaan aktual:**
+[Pemeriksaan $_SERVER["REQUEST_METHOD"] === "POST" tersedia di sekitar baris 88 dan.]
+**Status:** [Selesai]
