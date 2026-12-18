@@ -115,3 +115,15 @@ pengembangan P14.
 **Hasil pemeriksaan aktual:**
 [masih bisa mode tambah yaitu kirim/batal namun pada mode edit hanya bisa ubah namun belom bisa mengirimkan dikarenakan tombol belum ditambahkan]
 **Status pemeriksaan:** [Selesai]
+
+## D.2 Mengaktifkan Pengiriman Formulir Edit
+- Berkas: `index.php`
+- Lokasi perubahan: Elemen pembuka `#contactForm`
+- Metode pengiriman: `POST`
+- Atribut `onsubmit="return false;"`: [Sudah dihapus]
+**Hasil pemeriksaan aktual:**
+[Tag pembuka #contactForm tidak lagi memiliki atribut pencegah pengiriman.
+Status: Selesai.]
+**Status:** [Selesai]
+**Catatan:** Pengiriman formulir telah diaktifkan. Informasi aksi dan primary key akan ditambahkan
+pada tahap berikutnya.

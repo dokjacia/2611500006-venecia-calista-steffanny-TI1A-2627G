@@ -407,11 +407,10 @@ switch ($programStudi) {
             <?php if (isset($_GET["id"])): ?>
                 <p><?= bersihkan($pesanEdit); ?></p>
                 <?php endif; ?>
-       <form id="contactForm" class="js-contact-form <?= $modeEdit ? 'form-edit' : 'form-tambah' ?>"
-            <?= !$modeEdit ? 'data-validation="contact"' : '' ?>
-            action="index.php" method="post" novalidate
-            <?= $modeEdit ? 'onsubmit="return false;"' : '' ?>>
-
+     <form id="contactForm" class="js-contact-form <?= $modeEdit ? 'form-edit' : 'form-tambah' ?>"
+        <?= !$modeEdit ? 'data-validation="contact"' : '' ?>
+        action="index.php" method="post" novalidate>
+          
                 <div class="form-group">
                     <label for="nama">Nama Lengkap</label><br />
                     <input class="input-form" type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" minlength="3" maxlength="50" value="<?= bersihkan($nilaiForm["nama"] ?? "") ?>" required />
