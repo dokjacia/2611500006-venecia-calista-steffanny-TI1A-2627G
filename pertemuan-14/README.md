@@ -218,3 +218,14 @@ pada tahap berikutnya.
 **Status:** [Selesai]
 **Catatan kendala:**
 ["Tidak ada".]
+
+## F.2 Normalisasi Data Masukan
+- Normalisasi teks: `trim()`
+- Pembatasan checkbox: `in_array()` dengan nilai `HTML` dan `CSS`
+- Penghapusan duplikasi: `array_unique()`
+- Penyusunan ulang indeks: `array_values()`
+**Hasil pemeriksaan aktual:**
+[Data teks dirapikan dengan trim(). Pilihan checkbox dibatasi ke HTML/CSS dan duplikatnya dihapus.]
+**Status:** [Selesai]
+**Catatan kendala:**
+["Tidak ada".]
