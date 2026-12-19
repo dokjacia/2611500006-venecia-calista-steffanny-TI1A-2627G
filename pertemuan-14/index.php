@@ -329,10 +329,11 @@ unset($_SESSION["blokir_form"]);
 // P13: Menentukan sumber nilai formulir setelah hasil GET dan session tersedia.
 $modeEdit = isset($_GET["id"]);
 $recordDitemukan = ($dataEdit !== null);
-$nilaiForm = $recordDitemukan ? $dataEdit : $oldInput;
-$minatForm = $recordDitemukan
-    ? array_map("strtoupper", array_map("trim", explode(",", $dataEdit["minat"])))
-    : ($oldInput["minat"] ?? []);
+$nilaiForm = ($recordDitemukan && !$hasOldInput) ? $dataEdit : $oldInput;
+// P14: Modif mengubah data minat dari database menjadi larik.
+$minatForm = ($recordDitemukan && !$hasOldInput)
+? array_map("trim", explode(",", $dataEdit["minat"]))
+: ($oldInput["minat"] ?? []);
 $minatForm = is_array($minatForm) ? $minatForm : [];
 
 // Mengamankan data sebelum ditampilkan kembali ke halaman HTML.

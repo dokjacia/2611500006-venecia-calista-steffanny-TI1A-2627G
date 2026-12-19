@@ -417,4 +417,16 @@ pesan, minat, program studi, dan pesan.
 [oldInput diambil, dicek dengan $hasOldInput, lalu session dihapus.]
 **Status pemeriksaan:** [Sesuai]
 **Catatan kendala:**
-"Tidak ada".]
+["Tidak ada".]
+
+## I.3 Penentuan Sumber Nilai Formulir
+**Hasil pemeriksaan kode:**
+- `$nilaiForm` menggunakan `$dataEdit` ketika record ditemukan dan tidak terdapat old input:
+[Sesuai]
+- `$nilaiForm` menggunakan `$oldInput` ketika old input tersedia: [Sesuai]
+- `$minatForm` menggunakan sumber nilai yang sesuai: [Sesuai]
+**Catatan hasil pemeriksaan:**
+[Formulir memakai data database jika tidak ada old input; jika ada, memakai old input.]
+**Status pemeriksaan:** [Sesuai]
+**Catatan kendala:**
+[Tidak ada]
