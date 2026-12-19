@@ -363,10 +363,22 @@ pesan, minat, program studi, dan pesan.
 
 ## H.3 Pemertahanan Konteks Edit
 **Hasil pemeriksaan kode:**
-- Kondisi kegagalan UPDATE: [Sesuai/Belum sesuai]
-- Primary key disertakan pada tujuan redirect ketika gagal: [Ya/Tidak]
+- Kondisi kegagalan UPDATE: [Sesuai]
+- Primary key disertakan pada tujuan redirect ketika gagal: [Ya]
 - Tujuan redirect ketika gagal: `index.php?id={id}#contact`
 - Tujuan redirect ketika berhasil: `index.php#contact`
 **Catatan hasil pemeriksaan:**
-[Tuliskan hasil pemeriksaan aktual terhadap kondisi redirect.]
-**Status:** [Selesai/Belum selesai]
+[Form edit tetap terbuka jika UPDATE gagal.]
+**Status:** [Selesai]
+
+## H.4 Penampilan Flash Message
+- Variabel pesan kesalahan: `$errors`
+- Variabel pesan keberhasilan: `$statusValidasi`
+- Tampilan pesan kesalahan: `form - feedback - error`
+- Tampilan pesan keberhasilan: `form - feedback - success`
+- Fungsi penanganan keluaran: `bersihkan()`
+**Hasil pemeriksaan aktual:**
+- Pesan kesalahan: [Tersedia]
+- Pesan keberhasilan: [Tersedia]
+- Posisi pesan: [Sebelum formulir]
+**Status:** [Selesai]
