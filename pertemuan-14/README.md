@@ -284,11 +284,20 @@ pesan, minat, program studi, dan pesan.
 ["Tidak ada".]
 
 ## G.2 Penyusunan Kueri UPDATE
-- Nama tabel: `tbl_kontak_nim`
+- Nama tabel: `tbl_kontak_2611500006`
 - Variabel kueri: `$sqlUpdate`
 - Jumlah atribut yang diperbarui: 8
 - Kondisi record: `WHERE id = ?`
 - Penggabungan pilihan minat: `implode(", ", $minatValid)`
 **Hasil pemeriksaan aktual:**
-[Tuliskan hasil pemeriksaan kueri UPDATE dan kesesuaian atributnya dengan struktur tabel.]
-**Status:** [Selesai/Belum selesai]
+[ueri UPDATE mencakup 8 atribut dan memakai WHERE id = ?. Pilihan minat digabung dengan implode()..]
+**Status:** [Selesai]
+
+## G.3 Persiapan Kueri UPDATE
+- Fungsi: `mysqli_prepare()`
+- Koneksi: `$koneksi`
+- Kueri: `$sqlUpdate`
+- Variabel statement: `$stmtUpdate`
+**Hasil pemeriksaan aktual:**
+[sqlUpdate disiapkan dengan mysqli_prepare($koneksi, $sqlUpdate) dan hasilnya disimpan di $stmtUpdate (baris 213).]
+**Status:** [Selesai]

@@ -210,6 +210,7 @@ if (count($errors) > 0) {
                 SET nama = ?, email = ?, semester = ?, tanggal = ?,
                     jenis_pesan = ?, minat = ?, prodi = ?, pesan = ?
                 WHERE id = ?";
+                $stmtUpdate = mysqli_prepare($koneksi, $sqlUpdate);
         }
     } else {
     // Proses CREATE tetap dipertahankan
