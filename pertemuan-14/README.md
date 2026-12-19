@@ -430,3 +430,24 @@ pesan, minat, program studi, dan pesan.
 **Status pemeriksaan:** [Sesuai]
 **Catatan kendala:**
 [Tidak ada]
+
+## I.4 Pengujian Pemertahanan Nilai Formulir
+**Data record yang diuji:**
+- ID record: [1]
+- Nama: [vicimika]
+**Hasil pengujian:**
+| Elemen formulir | Hasil tampilan |
+| -------------------- | --------------------- |
+| Nama | [Sesuai] |
+| Email | [Sesuai] |
+| Semester | [Sesuai] |
+| Tanggal | [Sesuai] |
+| Radio jenis pesan | [Sesuai] |
+| Checkbox minat | [Sesuai] |
+| Select program studi | [Sesuai] |
+| Pesan | [Sesuai] |
+**Catatan hasil pengujian:**
+[Data Vicimika yang diuji berhasil tampil kembali di formulir setelah validasi gagal.]
+**Status pengujian:** [Berhasil]
+**Catatan kendala:**
+["Tidak ada".]
