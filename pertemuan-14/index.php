@@ -317,7 +317,14 @@ $errors = $_SESSION["form_errors"] ?? [];
 $statusValidasi = $_SESSION["status_validasi"] ?? "";
 $oldInput = $_SESSION["old_input"] ?? [];
 $oldInput = is_array($oldInput) ? $oldInput : [];
-unset($_SESSION["form_errors"], $_SESSION["status_validasi"], $_SESSION["old_input"]);
+$hasOldInput = isset($_SESSION["old_input"]);
+//p14
+$blokirForm = $_SESSION["blokir_form"] ?? false;
+unset($_SESSION["form_errors"]);
+unset($_SESSION["status_validasi"]);
+unset($_SESSION["old_input"]);
+// P14
+unset($_SESSION["blokir_form"]);
 
 // P13: Menentukan sumber nilai formulir setelah hasil GET dan session tersedia.
 $modeEdit = isset($_GET["id"]);
