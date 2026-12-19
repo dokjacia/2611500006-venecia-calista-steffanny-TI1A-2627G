@@ -451,3 +451,19 @@ pesan, minat, program studi, dan pesan.
 **Status pengujian:** [Berhasil]
 **Catatan kendala:**
 ["Tidak ada".]
+
+## I.5 Pengujian Primary Key dan Record Tidak Ditemukan
+**Hasil pengujian primary key tidak valid:**
+- ID yang diuji: [abc]
+- Pesan kesalahan: [Ditampilkan]
+- Formulir: [Diblokir]
+**Hasil pengujian record tidak ditemukan:**
+- ID yang diuji: [15]
+- Pesan kesalahan: [Ditampilkan]
+- Formulir edit: [Ditampilkan]
+- Tombol Simpan Perubahan: [Tidak ditampilkan]
+**Catatan hasil pengujian:**
+[ID tidak valid menampilkan pesan dan memblokir formulir. ID 15 menampilkan pesan error tanpa tombol Simpan Perubahan.]
+**Status pengujian:** [Berhasil]
+**Catatan kendala:**
+[Tidak ada]

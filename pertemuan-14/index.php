@@ -473,6 +473,7 @@ switch ($programStudi) {
             <?php if (isset($_GET["id"])): ?>
                 <p><?= bersihkan($pesanEdit); ?></p>
                 <?php endif; ?>
+            <?php if (!$blokirForm): ?>
      <form id="contactForm" class="js-contact-form <?= $modeEdit ? 'form-edit' : 'form-tambah' ?>"
         <?= !$modeEdit ? 'data-validation="contact"' : '' ?>
         action="index.php" method="post" novalidate>
@@ -537,6 +538,7 @@ switch ($programStudi) {
             
                 <p class="form-feedback" data-form-feedback aria-live="polite"></p>
             </form>
+            <?php endif; ?>
 
             <article id="hasilKontak" class="submission-result" aria-live="polite">
                 <h3>Data Kontak dari Basis Data</h3>
