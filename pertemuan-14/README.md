@@ -311,3 +311,14 @@ pesan, minat, program studi, dan pesan.
 **Hasil pemeriksaan aktual:**
 [9 parameter terikat sesuai urutan; $idUpdate di posisi terakhir.]
 **Status:** [Selesai]
+
+## G.5 Eksekusi Kueri UPDATE
+- Fungsi eksekusi: `mysqli_stmt_execute()`
+- Statement: `$stmtUpdate`
+- Pesan keberhasilan: `$_SESSION["status_validasi"]`
+- Pesan kegagalan: `$_SESSION["form_errors"]`
+- Pemertahanan nilai masukan: `$_SESSION["old_input"]`
+- Penutupan statement: `mysqli_stmt_close()`
+**Hasil pemeriksaan aktual:**
+[Tuliskan hasil pemeriksaan struktur eksekusi dan penanganan hasil UPDATE.]
+**Status:** [Selesai/Belum selesai]
