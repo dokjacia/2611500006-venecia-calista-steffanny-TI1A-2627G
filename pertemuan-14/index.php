@@ -301,8 +301,13 @@ unset($_SESSION["status_validasi"]);
     ];
 
     // PRG: mencegah pengiriman POST berulang ketika halaman dimuat ulang.
-    // Mengarahkan kembali browser ke halaman GET.
-header("Location: index.php#contact");
+    // Pertahankan konteks edit jika proses UPDATE gagal.
+$updateGagal = $aksiForm === "update"
+    && count($_SESSION["form_errors"] ?? []) > 0;
+$tujuan = $updateGagal
+    ? "index.php?id=" . $idUpdate . "#contact"
+    : "index.php#contact";
+header("Location: " . $tujuan);
 exit;
 }
 
