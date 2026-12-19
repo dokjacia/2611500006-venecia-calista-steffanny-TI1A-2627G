@@ -481,3 +481,18 @@ pesan, minat, program studi, dan pesan.
 **Catatan hasil pemeriksaan:**
 [Formulir mengirim aksi dan ID sesuai kondisi. Record yang tidak ditemukan tidak mengirim aksi UPDATE atau ID.]
 **Status:** [Selesai]
+
+## J.2 Memastikan Formulir Edit Berdasarkan Record
+**Hasil pemeriksaan record ditemukan:**
+- Data awal formulir: [Ditampilkan]
+- Tombol Simpan Perubahan: [Ditampilkan]
+- Tautan Batal: [Ditampilkan]
+**Hasil pemeriksaan record tidak ditemukan:**
+- Pesan data tidak ditemukan: [Ditampilkan]
+- Tombol pengiriman formulir: [Tidak ditampilkan]
+**Hasil pemeriksaan mode tambah:**
+- Tombol Kirim: [Ditampilkan]
+- Tombol Batal: [Ditampilkan]
+**Catatan hasil pengujian:**
+[ID 1 menampilkan data edit; ID 15 menampilkan pesan tanpa tombol kirim. Mode tambah menampilkan tombol Kirim dan Batal.]
+**Status:** [Selesai]
