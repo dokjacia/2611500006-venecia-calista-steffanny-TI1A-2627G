@@ -181,7 +181,11 @@ if (count($errors) > 0) {
     $_SESSION["form_errors"] = $errors;
     $_SESSION["old_input"] = $oldInput;
     unset($_SESSION["status_validasi"]);
-} else {
+    } elseif ($aksiForm === "update") {
+    // Proses UPDATE dikembangkan pada bagian G.
+    } else {
+    // Proses CREATE tetap dipertahankan
+    
 // Menyiapkan kueri INSERT.
 $sqlInsert = "INSERT INTO tbl_kontak_2611500006
 
