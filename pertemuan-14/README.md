@@ -242,6 +242,16 @@ pesan, minat, program studi, dan pesan.
 - Minat: [Sesuai]
 - Program studi: [Sesuai]
 - Pesan: [Sesuai]
-**Status:** [Selesai/Belum selesai]
+**Status:** [Selesai]
 **Catatan kendala:**
-[Tuliskan kendala yang ditemukan atau "Tidak ada".]
+["Tidak ada".]
+
+## F.4 Penyusunan Nilai Masukan
+- Nama larik: `$oldInput`
+- Jumlah elemen: 8
+- Data yang disimpan: nama, email, semester, tanggal, jenis pesan, minat, program studi, dan pesan.
+**Hasil pemeriksaan aktual:**
+[$oldInput berisi 8 data formulir sesuai daftar.]
+**Status:** [Selesai]
+**Catatan kendala:**
+["Tidak ada".]
