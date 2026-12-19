@@ -496,3 +496,13 @@ pesan, minat, program studi, dan pesan.
 **Catatan hasil pengujian:**
 [ID 1 menampilkan data edit; ID 15 menampilkan pesan tanpa tombol kirim. Mode tambah menampilkan tombol Kirim dan Batal.]
 **Status:** [Selesai]
+
+## J.3 Menerapkan dan Menguji Kondisi Penampilan Formulir
+- Kondisi penampilan: `if (!$blokirForm)`
+- Pengujian kondisi normal: Formulir ditampilkan
+- Pengujian sementara `$blokirForm = true`: [Formulir disembunyikan]
+- Setelah perintah sementara dihapus: [Formulir ditampilkan]
+- Perintah pengujian sementara: Sudah dihapus
+**Catatan hasil pengujian:**
+[Formulir tampil normal, tersembunyi saat blokir aktif, lalu tampil kembali setelah session blokir dihapus. Pengujian dilakukan melalui alur ID tidak valid.]
+**Status:** [Selesai]
