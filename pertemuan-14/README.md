@@ -506,3 +506,19 @@ pesan, minat, program studi, dan pesan.
 **Catatan hasil pengujian:**
 [Formulir tampil normal, tersembunyi saat blokir aktif, lalu tampil kembali setelah session blokir dihapus. Pengujian dilakukan melalui alur ID tidak valid.]
 **Status:** [Selesai]
+
+## J.4 Memverifikasi Hasil UPDATE melalui READ
+**Data record yang diuji:**
+- ID record: [3]
+- Nama sebelum UPDATE: [kim dokja]
+- Nama setelah UPDATE: [kim dokja 49]
+**Hasil pengujian:**
+- Proses UPDATE: [Berhasil]
+- Pesan keberhasilan: [Ditampilkan]
+- Data terbaru pada READ: [Ditampilkan]
+- Kesesuaian data hasil READ: [Sesuai]
+**Catatan hasil pengujian:**
+[setelah diperbarui data posisi kembali sebagai id 3 tetapi form sudah berbubah sesuai apa yang diedit]
+**Status:** [Berhasil]
+**Catatan kendala:**
+["Tidak ada".]
