@@ -406,3 +406,15 @@ pesan, minat, program studi, dan pesan.
 **Status pemeriksaan:** [Sesuai]
 **Catatan kendala:**
 ["Tidak ada".]
+
+## I.2 Pengambilan Nilai Masukan dari Session
+**Hasil pemeriksaan kode:**
+- Pengambilan `$oldInput`: [Sesuai]
+- Deklarasi `$hasOldInput`: [Sesuai]
+- Penghapusan `$_SESSION["old_input"]`: [Sesuai]
+- Urutan penempatan kode: [Sesuai]
+**Catatan hasil pemeriksaan:**
+[oldInput diambil, dicek dengan $hasOldInput, lalu session dihapus.]
+**Status pemeriksaan:** [Sesuai]
+**Catatan kendala:**
+"Tidak ada".]
