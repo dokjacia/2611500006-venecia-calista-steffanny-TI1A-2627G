@@ -356,7 +356,17 @@ pesan, minat, program studi, dan pesan.
 - Fungsi redirect: `header()`
 - Penghentian pemrosesan: `exit`
 **Hasil pemeriksaan aktual:**
-[Tuliskan hasil pemeriksaan kondisi dan tujuan redirect pada kode.]
-**Status:** [Selesai/Belum selesai]
+[ika UPDATE gagal, kembali ke form edit dengan ID. Selain itu, kembali ke halaman kontak. Redirect memakai header() lalu dihentikan dengan exit.]
+**Status:** [Selesai]
 **Catatan kendala:**
-[Tuliskan kendala yang ditemukan atau "Tidak ada".]
+["Tidak ada".]
+
+## H.3 Pemertahanan Konteks Edit
+**Hasil pemeriksaan kode:**
+- Kondisi kegagalan UPDATE: [Sesuai/Belum sesuai]
+- Primary key disertakan pada tujuan redirect ketika gagal: [Ya/Tidak]
+- Tujuan redirect ketika gagal: `index.php?id={id}#contact`
+- Tujuan redirect ketika berhasil: `index.php#contact`
+**Catatan hasil pemeriksaan:**
+[Tuliskan hasil pemeriksaan aktual terhadap kondisi redirect.]
+**Status:** [Selesai/Belum selesai]

@@ -302,8 +302,8 @@ unset($_SESSION["status_validasi"]);
 
     // PRG: mencegah pengiriman POST berulang ketika halaman dimuat ulang.
     // Pertahankan konteks edit jika proses UPDATE gagal.
-$updateGagal = $aksiForm === "update"
-    && count($_SESSION["form_errors"] ?? []) > 0;
+$updateGagal = $aksiForm === "update"  && count($_SESSION["form_errors"] ?? []) > 0;
+
 $tujuan = $updateGagal
     ? "index.php?id=" . $idUpdate . "#contact"
     : "index.php#contact";
