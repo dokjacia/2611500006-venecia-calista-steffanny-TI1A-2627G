@@ -83,10 +83,10 @@ mysqli_stmt_close($stmtEdit);
 }
 }
 
-// P12: Mengambil dan memvalidasi data formulir.
+// P12/P14: Memproses formulir tambah dan edit.
 $errors = [];
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
-    // P14
+// P14
 $aksiForm = is_string($_POST["aksi"] ?? null) ? $_POST["aksi"] : "";
 $idUpdate = null;
 // P14: Memastikan aksi formulir sesuai dengan operasi yang diizinkan.
@@ -95,13 +95,6 @@ $_SESSION["form_errors"] = ["Aksi formulir tidak valid. Tidak ada perubahan data
 $_SESSION["blokir_form"] = true;
 header("Location: index.php#contact");
 exit;
-}
-...
-if ($_SERVER["REQUEST_METHOD"] === "POST") {
-...
-// P14: Memastikan aksi formulir sesuai dengan operasi yang diizinkan.
-if (!in_array($aksiForm, ["tambah", "update"], true)) {
-...
 }
 // P14: Memvalidasi primary key sebelum proses UPDATE.
 if ($aksiForm === "update") {
@@ -115,6 +108,7 @@ header("Location: index.php#contact");
 exit;
 }
 }
+// Kode pengambilan dan pemrosesan data formulir dilanjutkan pada bagian F.
 // Pemrosesan data formulir dilakukan di dalam blok ini.
 //Pada berkas index.php , perhatikan kode pengambilan data berikut:
 // Mengambil data teks dari formulir.
@@ -280,8 +274,8 @@ unset($_SESSION["status_validasi"]);
     // Mengarahkan kembali browser ke halaman GET.
 header("Location: index.php#contact");
 exit;
-    
 }
+
 
 // P12: Mengambil pesan sementara dari session setelah redirect.
 $errors = $_SESSION["form_errors"] ?? [];
@@ -439,15 +433,13 @@ switch ($programStudi) {
      <form id="contactForm" class="js-contact-form <?= $modeEdit ? 'form-edit' : 'form-tambah' ?>"
         <?= !$modeEdit ? 'data-validation="contact"' : '' ?>
         action="index.php" method="post" novalidate>
-          
-        <form id="contactForm" class="js-contact-form ...
+
             <?php if ($modeEdit && $recordDitemukan): ?>
             <input type="hidden" name="aksi" value="update" />
             <input type="hidden" name="id" value="<?= bersihkan($dataEdit["id"]); ?>" />
             <?php elseif (!$modeEdit): ?>
             <input type="hidden" name="aksi" value="tambah" />
             <?php endif; ?>
-            <p class="form-feedback" ...
 
                 <div class="form-group">
                     <label for="nama">Nama Lengkap</label><br />

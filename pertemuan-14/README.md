@@ -190,3 +190,17 @@ pada tahap berikutnya.
 **Hasil pemeriksaan aktual:**
 [sebelum data formulir dibaca. ID tidak valid akan menampilkan pesan dan mengarahkan kembali ke halaman kontak.]
 **Status:** [Selesai]
+
+## E.4 Pemeriksaan Penanganan Permintaan Tidak Valid
+**Hasil pemeriksaan kode:**
+- Aksi formulir tidak valid: [Ditangani/]
+- Primary key tidak valid: [Ditangani/]
+- Pesan kesalahan disimpan melalui session: [Ya]
+- Redirect dilakukan: [Ya]
+- Pemrosesan dihentikan menggunakan `exit`: [Ya]
+- Urutan pemeriksaan: [Sesuai]
+**Catatan hasil pemeriksaan:**
+[emeriksaan aksi dan primary key ditempatkan di dalam blok POST, sebelum pengambilan dan pemrosesan data formulir.]
+**Status:** [Selesai]
+**Catatan kendala:**
+["Tidak ada".]
