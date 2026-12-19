@@ -316,8 +316,8 @@ exit;
 $errors = $_SESSION["form_errors"] ?? [];
 $statusValidasi = $_SESSION["status_validasi"] ?? "";
 $oldInput = $_SESSION["old_input"] ?? [];
-$oldInput = is_array($oldInput) ? $oldInput : [];
 $hasOldInput = isset($_SESSION["old_input"]);
+$oldInput = is_array($oldInput) ? $oldInput : [];
 //p14
 $blokirForm = $_SESSION["blokir_form"] ?? false;
 unset($_SESSION["form_errors"]);

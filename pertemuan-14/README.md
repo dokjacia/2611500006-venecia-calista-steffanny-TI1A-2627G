@@ -385,12 +385,24 @@ pesan, minat, program studi, dan pesan.
 
 ## H.5 Pengelolaan Flash Message dan Session
 **Hasil pemeriksaan aktual:**
-- Pengambilan `form_errors`: [Sesuai/Belum sesuai]
-- Pengambilan `status_validasi`: [Sesuai/Belum sesuai]
-- Pengambilan `old_input`: [Sesuai/Belum sesuai]
-- Pemeriksaan `hasOldInput`: [Sesuai/Belum sesuai]
-- Pengambilan `blokir_form`: [Sesuai/Belum sesuai]
-- Penghapusan session setelah diambil: [Sesuai/Belum sesuai]
-**Status:** [Selesai/Belum selesai]
+- Pengambilan `form_errors`: [Sesuai]
+- Pengambilan `status_validasi`: [Sesuai]
+- Pengambilan `old_input`: [Sesuai]
+- Pemeriksaan `hasOldInput`: [Sesuai]
+- Pengambilan `blokir_form`: [Sesuai]
+- Penghapusan session setelah diambil: [Sesuai]
+**Status:** [Selesai]
 **Catatan kendala:**
-[Tuliskan kendala yang ditemukan atau "Tidak ada".]
+["Tidak ada".]
+
+## I.1 Penyimpanan Nilai Masukan ke Session
+**Hasil pemeriksaan kode:**
+- Validasi gagal: [Tersedia]
+- Record tidak ditemukan: [Tersedia]
+- Kueri UPDATE gagal disiapkan: [Tersedia]
+- Eksekusi UPDATE gagal: [Tersedia]
+**Catatan hasil pemeriksaan:**
+[Isian form disimpan agar tidak hilang.]
+**Status pemeriksaan:** [Sesuai]
+**Catatan kendala:**
+["Tidak ada".]
