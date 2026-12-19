@@ -301,3 +301,13 @@ pesan, minat, program studi, dan pesan.
 **Hasil pemeriksaan aktual:**
 [sqlUpdate disiapkan dengan mysqli_prepare($koneksi, $sqlUpdate) dan hasilnya disimpan di $stmtUpdate (baris 213).]
 **Status:** [Selesai]
+
+## G.4 Pengikatan Parameter UPDATE
+- Fungsi: `mysqli_stmt_bind_param()`
+- Statement: `$stmtUpdate`
+- String tipe: `ssisssssi`
+- Jumlah parameter: 9
+- Primary key: `$idUpdate`
+**Hasil pemeriksaan aktual:**
+[9 parameter terikat sesuai urutan; $idUpdate di posisi terakhir.]
+**Status:** [Selesai]
