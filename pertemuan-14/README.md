@@ -320,5 +320,20 @@ pesan, minat, program studi, dan pesan.
 - Pemertahanan nilai masukan: `$_SESSION["old_input"]`
 - Penutupan statement: `mysqli_stmt_close()`
 **Hasil pemeriksaan aktual:**
-[Tuliskan hasil pemeriksaan struktur eksekusi dan penanganan hasil UPDATE.]
-**Status:** [Selesai/Belum selesai]
+[UPDATE dijalankan, hasilnya ditangani dengan pesan sukses atau gagal, lalu statement ditutup. Nilai formulir disimpan jika gagal.]
+**Status:** [Selesai]
+
+## G.6 Penanganan Hasil dan Kegagalan UPDATE
+**Hasil pemeriksaan kode:**
+- Record tidak ditemukan atau tidak dapat diperiksa: [Ditangani/]
+- Kueri UPDATE gagal disiapkan: [Ditangani/]
+- Eksekusi UPDATE gagal: [Ditangani/]
+- Eksekusi UPDATE berhasil: [Ditangani/]
+- Nilai masukan dipertahankan ketika gagal: [Ya]
+- Statement ditutup: [Ya]
+- Kode CREATE P13 tetap dipertahankan: [Ya]
+**Catatan hasil pemeriksaan:**
+[cabang UPDATE menangani kondisi gagal dan berhasil, sedangkan cabang CREATE tetap berisi kode INSERT.]
+**Status:** [Selesai]
+**Catatan kendala:**
+["Tidak ada".]
