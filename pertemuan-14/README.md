@@ -467,3 +467,17 @@ pesan, minat, program studi, dan pesan.
 **Status pengujian:** [Berhasil]
 **Catatan kendala:**
 [Tidak ada]
+
+## J.1 Memastikan Pemisahan Aksi Formulir
+**Hasil pemeriksaan formulir tambah:**
+- Nilai `aksi`: [tambah]
+- Primary key: [Tidak dikirimkan]
+**Hasil pemeriksaan formulir edit:**
+- Nilai `aksi`: [update]
+- Primary key: [1]
+**Hasil pemeriksaan record tidak ditemukan:**
+- Aksi UPDATE: [Tidak dikirimkan]
+- Primary key UPDATE: [Tidak dikirimkan]
+**Catatan hasil pemeriksaan:**
+[Formulir mengirim aksi dan ID sesuai kondisi. Record yang tidak ditemukan tidak mengirim aksi UPDATE atau ID.]
+**Status:** [Selesai]
