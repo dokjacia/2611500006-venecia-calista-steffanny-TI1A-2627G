@@ -110,6 +110,7 @@ exit;
 }
 // Kode pengambilan dan pemrosesan data formulir dilanjutkan pada bagian F.
 // Pemrosesan data formulir dilakukan di dalam blok ini.
+
 //Pada berkas index.php , perhatikan kode pengambilan data berikut:
 // Mengambil data teks dari formulir.
 $nama = is_string($_POST["nama"] ?? null)
@@ -190,6 +191,7 @@ $minatValid[] = $pilihan;
 }
 }
 }
+$minatValid = array_values(array_unique($minatValid));
 // Validasi topik yang diminati.
 if (count($minatValid) === 0) {
 $errors[] = "Pilih minimal satu topik yang diminati.";
