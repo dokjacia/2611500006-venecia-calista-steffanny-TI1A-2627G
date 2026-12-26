@@ -40,6 +40,28 @@ CRUD.
 **Status pemeriksaan:** [Berhasil]
 **Catatan kendala:** ["Tidak ada".]
 
+## B.3 Pemeriksaan Basis Data dan Tabel Kontak
+- Nama basis data: `db_pwd_2611500006`
+- Nama tabel: `tbl_kontak_2611500006`
+- Atribut primary key: `id`
+- Tipe data `id`: `INT`
+- `AUTO_INCREMENT`: [Ya]
+- Jumlah record saat pemeriksaan: [7]
+- Record yang tersedia untuk pengujian: [ID 1, 2, 3, 5, 6, 7, dan 9]
+
+**Hasil pemeriksaan:**
+- Basis data tersedia: [Ya]
+- Tabel kontak tersedia: [Ya]
+- Struktur atribut sesuai: [Ya]
+- Primary key dan `AUTO_INCREMENT` sesuai: [Ya]
+- Record kontak tersedia: [Ya]
+
+**Catatan hasil pemeriksaan:**
+Pemeriksaan langsung ke MySQL menunjukkan basis data `db_pwd_2611500006` dan tabel `tbl_kontak_2611500006` tersedia. Kolom `id` bertipe `INT`, menjadi primary key, dan menggunakan `AUTO_INCREMENT`. Terdapat 7 record dengan ID 1, 2, 3, 5, 6, 7, dan 9. Nama `db_pwd_nim` dan `tbl_kontak_nim` pada format pemeriksaan merupakan nama contoh; proyek ini menggunakan nama basis data dan tabel yang menyertakan NIM. Berkas SQL proyek memuat ID 1, 2, 3, 5, 6, 7, dan 8, sehingga isi dump berbeda dari record pada server saat pemeriksaan.
+
+**Status pemeriksaan:** [Berhasil]
+**Catatan kendala:** [Isi record pada server MySQL berbeda dari isi berkas SQL proyek.]
+
 ## B.2 Pemeriksaan Struktur Direktori dan Lingkungan Pengembangan
 **Lokasi direktori proyek:**
 `C:\KULIAH\www\pwd\TI1A\2611500006-venecia-calista-steffanny-TI1A-2627G\pertemuan-15\`
