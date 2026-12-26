@@ -39,3 +39,35 @@ CRUD.
 [Aplikasi P14 dapat diakses melalui Apache dan berhasil terhubung dengan MySQL. Data kontak berhasil ditampilkan pada halaman utama. Pengujian CREATE berhasil menyimpan data baru, sedangkan pengujian UPDATE berhasil mengubah data pada record yang dipilih. Record pengujian sementara telah dibersihkan setelah pengujian.]
 **Status pemeriksaan:** [Berhasil]
 **Catatan kendala:** ["Tidak ada".]
+
+## B.2 Pemeriksaan Struktur Direktori dan Lingkungan Pengembangan
+**Lokasi direktori proyek:**
+`C:\KULIAH\www\pwd\TI1A\2611500006-venecia-calista-steffanny-TI1A-2627G\pertemuan-15\`
+
+**Hasil pemeriksaan struktur direktori:**
+- `index.php`: [Tersedia]
+- `fungsi.php`: [Tersedia]
+- `koneksi.php`: [Tersedia]
+- `script.js`: [Tersedia]
+- `style.css`: [Tersedia]
+- `README.md`: [Tersedia]
+- Berkas basis data `db_pwd_2611500006.sql`: [Tersedia]
+- Direktori `img/` dan berkas `foto-profil.jpg`: [Tersedia]
+
+**Hasil pemeriksaan layanan:**
+- Apache: [Berjalan]
+- MySQL: [Berjalan]
+
+**Alamat aplikasi P15:**
+`http://localhost/pwd/TI1A/2611500006-venecia-calista-steffanny-TI1A-2627G/pertemuan-15/`
+
+**Hasil pengujian aplikasi:**
+- Halaman utama: [Dapat diakses]
+- Tampilan profil dan navigasi: [Sesuai]
+- Penyajian data kontak: [Data berhasil ditampilkan]
+
+**Catatan hasil pemeriksaan:**
+Direktori P15 beserta berkas PHP, JavaScript, CSS, README, berkas SQL, serta direktori dan foto profil tersedia. Apache dan MySQL berjalan. Halaman aplikasi berhasil diakses dengan respons HTTP 200; tampilan profil dan navigasi muncul, dan data kontak berhasil ditampilkan dari basis data.
+
+**Status pemeriksaan:** [Berhasil]
+**Catatan kendala:** ["Tidak ada".]
