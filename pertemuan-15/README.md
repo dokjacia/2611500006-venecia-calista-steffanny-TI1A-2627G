@@ -7,7 +7,7 @@
 - Baseline: Kode final P14
 ## Ruang Lingkup P15
 Pengembangan P15 melanjutkan aplikasi P14 dengan menambahkan operasi DELETE pada tabel
-`tbl_kontak_nim` serta mengintegrasikan operasi CRUD.
+`tbl_kontak_2611500006` serta mengintegrasikan operasi CRUD.
 Ruang lingkup pengembangan meliputi:
 1. Penambahan formulir Delete pada halaman READ.
 2. Pengiriman permintaan penghapusan menggunakan metode POST setelah konfirmasi pengguna.
@@ -26,7 +26,7 @@ tabel tidak termasuk dalam pembahasan P15.
 CRUD.
 - Fokus pengembangan: Penghapusan data melalui POST dan integrasi CRUD pada satu tabel.
 - Status: Ruang lingkup pengembangan telah dipahami.
-- Perubahan kode: Belum dilakukan pada tahap
+- Perubahan kode: Belum dilakukan pada tahap pendahuluan.
 
 ## B.1 Pemeriksaan Artefak P14
 - Direktori sumber: `pertemuan - 14/`
@@ -100,7 +100,7 @@ Pemeriksaan langsung ke MySQL menunjukkan basis data `db_pwd_2611500006` dan tab
 - Metode pengiriman: POST setelah konfirmasi pengguna.
 - Pemrosesan: Validasi primary key dan MySQLi Prepared Statement
 - Penanganan hasil: PRG dan flash message berbasis session.
-- Tujuan penghapusan: Satu record pada tabel `tbl_kontak_nim`.
+- Tujuan penghapusan: Satu record pada tabel `tbl_kontak_2611500006`.
 - Perubahan kode: Belum dilakukan pada tahap ini.
 - Status: Alur operasi DELETE telah dipahami.
 
@@ -119,7 +119,7 @@ Pemeriksaan langsung ke MySQL menunjukkan basis data `db_pwd_2611500006` dan tab
 
 ### E. Menjalankan Operasi DELETE
 - Berkas: `index.php`
-- Kueri: `DELETE FROM tbl_kontak_nim WHERE id = ?`.
+- Kueri: `DELETE FROM tbl_kontak_2611500006 WHERE id = ?`.
 - Pemrosesan: MySQLi Prepared Statement.
 - Parameter: `$idHapus` dengan tipe integer.
 - Pemeriksaan hasil: `mysqli_stmt_affected_rows()`.
@@ -128,7 +128,6 @@ Pemeriksaan langsung ke MySQL menunjukkan basis data `db_pwd_2611500006` dan tab
 - Pengujian fungsional: Dilakukan pada tahap G.
 - Status: Kode DELETE telah ditambahkan.
 
-Tambahkan dokumentasi aktual pada pertemuan - 15 \ README.md:
 ### F. Menerapkan PRG dan Flash Message
 - Pengalihan: `index.php#contact` setelah pemrosesan DELETE.
 - Pola: Post - Redirect - Get (PRG).
@@ -136,3 +135,14 @@ Tambahkan dokumentasi aktual pada pertemuan - 15 \ README.md:
 - Penampilan pesan: Menggunakan mekanisme flash message P14.
 - Pengujian fungsional: Dilakukan pada tahap G.
 - Status: Pemeriksaan kode selesai.
+
+### G. Pengujian Fungsional DELETE
+- Penghapusan record uji melalui POST: [Berhasil]
+- Record uji: ID 13, dibuat khusus untuk pengujian dan telah dihapus.
+- Hasil DELETE: Pesan keberhasilan tampil setelah redirect; record tidak ditemukan lagi di basis data.
+- Pengujian ID tidak valid (`0`): Pesan kesalahan validasi tampil; tidak ada record yang dihapus.
+- Pengujian ID yang tidak tersedia (`999999`): Pesan bahwa data tidak ditemukan tampil.
+- Pola PRG: Redirect kembali ke `index.php#contact` setelah setiap permintaan DELETE.
+- Record permanen: Tidak diubah oleh pengujian.
+- Status pengujian: [Berhasil]
+- Catatan kendala: [Tidak ada.]
