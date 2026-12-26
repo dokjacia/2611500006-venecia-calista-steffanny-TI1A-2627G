@@ -136,7 +136,7 @@ Pemeriksaan langsung ke MySQL menunjukkan basis data `db_pwd_2611500006` dan tab
 - Pengujian fungsional: Dilakukan pada tahap G.
 - Status: Pemeriksaan kode selesai.
 
-### G. Pengujian Fungsional DELETE
+### G. Menambahkan Formulir DELETE
 - Penghapusan record uji melalui POST: [Berhasil]
 - Record uji: ID 13, dibuat khusus untuk pengujian dan telah dihapus.
 - Hasil DELETE: Pesan keberhasilan tampil setelah redirect; record tidak ditemukan lagi di basis data.
@@ -146,3 +146,12 @@ Pemeriksaan langsung ke MySQL menunjukkan basis data `db_pwd_2611500006` dan tab
 - Record permanen: Tidak diubah oleh pengujian.
 - Status pengujian: [Berhasil]
 - Catatan kendala: [Tidak ada.]
+
+### H. Persiapan UAS
+- Ruang lingkup: Pengembangan aplikasi CRUD satu tabel.
+- Materi: HTML, CSS, PHP, MySQLi, validasi, session, PRG, dan Git/GitHub.
+- Durasi UAS: 100 menit.
+- Lingkungan pengerjaan: Laragon dan localhost; Apache dan MySQL berjalan dan aplikasi P15 berhasil diakses.
+- Pengumpulan: Repositori GitHub dan LMS sesuai instruksi perkuliahan.
+- Status: Persiapan teknis telah diperiksa dan materi telah diterapkan pada pengembangan serta pengujian CRUD P15.
+- Catatan: Pengumpulan ke LMS belum dapat diverifikasi dari pemeriksaan ini.
